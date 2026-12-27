@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">ASCII Art Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="topbar">
+            <h1 data-i18n="title">ASCII Art Generator</h1>
+            <select id="lang">
+                <option value="ru">RU</option>
+                <option value="en">EN</option>
+                <option value="es">ES</option>
+            </select>
+        </div>
+        <p data-i18n="subtitle">Введите текст — получите ASCII-арт</p>
+
+        <div class="input-group">
+            <input type="text" id="text-input" data-i18n-placeholder="placeholder" placeholder="Введите слово...">
+            <button id="generate-btn" data-i18n="generate">Сгенерировать</button>
+        </div>
+
+        <pre id="output"></pre>
+        <button id="copy-btn" data-i18n="copy" class="hidden">Скопировать</button>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
